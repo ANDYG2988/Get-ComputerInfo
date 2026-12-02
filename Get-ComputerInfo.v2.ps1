@@ -1,11 +1,3 @@
-﻿<#
-.SYNOPSIS
-    Gathers comprehensive system information and exports it to a master CSV spreadsheet and an HTML report.
-.PARAMETER OutputPath
-    Optional folder path to save the CSV and HTML files. If omitted, a folder browser dialog is shown.
-.PARAMETER NoOpen
-    If specified, does not automatically open the output folder after completion.
-#>
 [CmdletBinding()]
 param(
     [Parameter(Mandatory = $false)]
